@@ -1,0 +1,12 @@
+{
+	"manifestVersion": 1,
+	"name": "PulseGrid",
+	"namespace": "PulseGrid",
+	"version": "1.0.0",
+	"description": "Fast-paced reaction and tactical signal defense game for BASE3.",
+	"license": "GPL-3.0-or-later",
+	"dependencies": {
+		"Base3Framework": ">=4.10.0",
+		"UiFoundation": ">=4.3.0"
+	}
+}
