@@ -1,11 +1,11 @@
 <?php declare(strict_types=1);
 
-namespace PulseGrid\Display;
+namespace Base3\PulseGrid\Display;
 
-use Base3\Api\IAssetResolver;
-use Base3\Api\IDisplay;
-use Base3\Api\IHelp;
-use Base3\Api\IMvcView;
+use Base3\CoreFoundation\Api\IAssetResolver;
+use Base3\CoreFoundation\Api\IDisplay;
+use Base3\CoreFoundation\Api\IHelp;
+use Base3\CoreFoundation\Api\IMvcView;
 
 final class PulseGridDisplay implements IDisplay, IHelp {
 

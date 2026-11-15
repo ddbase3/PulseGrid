@@ -1,8 +1,8 @@
 <?php declare(strict_types=1);
 
-namespace PulseGrid\SettingsTab;
+namespace Base3\PulseGrid\SettingsTab;
 
-use UiFoundation\Settings\AbstractFeatureSettingsTab;
+use Base3\UiFoundation\Settings\AbstractFeatureSettingsTab;
 
 /** Discoverable navigation entry; display operations authorize independently. */
 final class PulsegridSettingsTab extends AbstractFeatureSettingsTab {

@@ -1,8 +1,8 @@
 <?php declare(strict_types=1);
 
-namespace PulseGrid\Test\SettingsTab;
+namespace Base3\PulseGrid\Test\SettingsTab;
 
-use PulseGrid\SettingsTab\PulsegridSettingsTab;
+use Base3\PulseGrid\SettingsTab\PulsegridSettingsTab;
 use PHPUnit\Framework\TestCase;
 use ReflectionClass;
 

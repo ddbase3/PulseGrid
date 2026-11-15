@@ -1,7 +1,7 @@
 {
 	"manifestVersion": 1,
 	"name": "PulseGrid",
-	"namespace": "PulseGrid",
+	"namespace": "Base3\\PulseGrid",
 	"version": "1.0.0",
 	"description": "Fast-paced reaction and tactical signal defense game for BASE3.",
 	"license": "GPL-3.0-or-later",

@@ -23,7 +23,7 @@ Pulse Grid is an independent BASE3 game plugin. It mixes rapid reaction with tac
 
 ## BASE3 integration
 
-The discoverable plugin class is `PulseGrid\PulseGridPlugin` (`IPlugin`). Its output is `PulseGrid\Display\PulseGridDisplay` (`IDisplay`, `IHelp`), addressable by the globally unique output name `pulsegriddisplay`. It uses BASE3's `IMvcView` and `IAssetResolver` without host-specific dependencies.
+The discoverable plugin class is `Base3\PulseGrid\PulseGridPlugin` (`IPlugin`). Its output is `Base3\PulseGrid\Display\PulseGridDisplay` (`IDisplay`, `IHelp`), addressable by the globally unique output name `pulsegriddisplay`. It uses BASE3's `IMvcView` and `IAssetResolver` without host-specific dependencies.
 
 The plugin is installable as `plugin/PulseGrid` in standalone BASE3 or as
 `components/Base3/PulseGrid` in the current ILIAS 10 deployment. The existing
