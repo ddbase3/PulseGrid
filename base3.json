@@ -2,11 +2,19 @@
 	"manifestVersion": 1,
 	"name": "PulseGrid",
 	"namespace": "Base3\\PulseGrid",
-	"version": "1.0.0",
+	"version": "5.0.0",
 	"description": "Fast-paced reaction and tactical signal defense game for BASE3.",
 	"license": "GPL-3.0-or-later",
+	"maintainers": [
+		{
+			"name": "Daniel Dahme",
+			"url": "https://www.base3.de",
+			"email": "info@base3.de"
+		}
+	],
+	"repository": "https://github.com/ddbase3/PulseGrid",
 	"dependencies": {
-		"Base3Framework": ">=4.10.0",
-		"UiFoundation": ">=4.3.0"
+		"Base3Framework": ">=5.0.0",
+		"UiFoundation": ">=5.0.0"
 	}
 }
